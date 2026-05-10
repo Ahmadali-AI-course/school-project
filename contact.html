@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greenfield Academy | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">Greenfield <span>Academy</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="main-navigation" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <nav class="nav-links" id="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="news.html">News</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero">
+      <div class="container hero-content fade-in">
+        <h1>Contact Greenfield Academy</h1>
+        <p>We would love to hear from you. Send us a message or visit our campus to learn more about life at Greenfield.</p>
+      </div>
+    </section>
+
+    <section class="section container fade-in">
+      <div class="section-title">Get in Touch</div>
+      <div class="contact-grid">
+        <form id="contact-form" class="contact-form">
+          <div class="field-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message" required></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+          <div id="form-message" class="success-message" style="display:none;"></div>
+        </form>
+
+        <div class="contact-details">
+          <div class="highlight-card">
+            <h3>School Address</h3>
+            <p>356 Greenfield Lane<br>Hillside, State 12345</p>
+          </div>
+          <div class="highlight-card">
+            <h3>Phone & Email</h3>
+            <p>Phone: (555) 012-3456<br>Email: info@greenfieldacademy.edu</p>
+          </div>
+          <div class="map-placeholder">
+            <p>Google Maps placeholder</p>
+            <p>123 Greenfield Lane, Hillside</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">&copy; 2026 Greenfield Academy. Placeholder content for a school website.</div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
